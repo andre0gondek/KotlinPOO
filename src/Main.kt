@@ -1,14 +1,16 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-fun main() {
-    val name = "Kotlin"
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    println("Hello, " + name + "!")
+fun main(){
+    val pessoa1 = Pessoa("Carlos", 30)
+    val pessoa2 = Pessoa("André", 34)
 
-    for (i in 1..5) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        println("i = $i")
+    println("Nome da pessoa 01: ${pessoa1.nome}")
+    pessoa1.apresentar()
+
+    println("Idade da pessoa 02: ${pessoa2.idade}")
+    pessoa2.apresentar()
+
+}
+class Pessoa(val nome: String, var idade: Int){
+    fun apresentar(){
+        println("Olá meu nome é $nome, e eu tenho $idade anos!")
     }
 }
